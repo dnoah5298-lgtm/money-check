@@ -1,0 +1,2 @@
+# Settings for the Supabase command-line tool, used by .github/workflows/deploy.yml.
+project_id = "money-check"
