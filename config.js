@@ -3,7 +3,7 @@
 // and your data is protected by your sign-in.
 window.MONEY_CONFIG = {
   // Supabase → Project Settings → API: "Project URL", e.g. https://abcdefghijkl.supabase.co
-  supabaseUrl: '',
+  supabaseUrl: 'https://kcpsafttaqxtmcxzonyr.supabase.co',
   // Supabase → Project Settings → API Keys: the "publishable" (or "anon public") key
   supabaseKey: '',
 };
